@@ -1,0 +1,66 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "gstreamer1",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.28.0-1",
+        "old": "1.28.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "gstreamer1",
+        "old": "gstreamer1"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.28.0",
+        "old": "1.28.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 4,
+      "old_total": 4,
+      "removed": [],
+      "unchanged": [
+        "0001-gst-inspect-add-mode-to-output-RPM-requires-format.patch",
+        "gstreamer-1.28.0.tar.xz",
+        "gstreamer1.attr",
+        "gstreamer1.prov"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "b77b4b1b79bf3e9d88d137a4beb0ee6298aeecd94c9dec66b83d57fcff779111",
+      "exists_in_core": true,
+      "new_sha256": "b77b4b1b79bf3e9d88d137a4beb0ee6298aeecd94c9dec66b83d57fcff779111",
+      "old_lock_sha256": "b77b4b1b79bf3e9d88d137a4beb0ee6298aeecd94c9dec66b83d57fcff779111"
+    },
+    "spec_file": "gstreamer1.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "gstreamer1",
+  "run_id": "20260427T175349Z"
+}

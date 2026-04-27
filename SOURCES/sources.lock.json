@@ -1,0 +1,78 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 3,
+    "total": 4
+  },
+  "items": [
+    {
+      "dst_name": "gstreamer-1.28.0.tar.xz",
+      "gost12": "d5349f80879cefa44cd89b10f51de2643e5c9496a1cc3de729a00553622959b3",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "gstreamer-1.28.0.tar.xz",
+      "remote_url": "https://gstreamer.freedesktop.org/src/gstreamer/gstreamer-1.28.0.tar.xz",
+      "sha256": "6c8676bc39a2b41084fd4b21d2c37985c69ac979c03ce59575db945a3a623afd",
+      "size": 1904736,
+      "token": "https://gstreamer.freedesktop.org/src/gstreamer/gstreamer-1.28.0.tar.xz",
+      "wanted": "gstreamer-1.28.0.tar.xz"
+    },
+    {
+      "dst_name": "gstreamer1.prov",
+      "gost12": "006da82497433e097b6b824740f8079ba2b12102bc204dea208b6802d3fc2814",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "gstreamer1.prov",
+      "remote_url": "https://src.fedoraproject.org/rpms/gstreamer1/raw/rawhide/f/gstreamer1.prov",
+      "sha256": "ccf26099c6413e2d4acc3bc22ad75c4e0954d09965ea47c888b5374705f881ba",
+      "size": 946,
+      "token": "https://src.fedoraproject.org/rpms/gstreamer1/raw/rawhide/f/gstreamer1.prov",
+      "wanted": "gstreamer1.prov"
+    },
+    {
+      "dst_name": "gstreamer1.attr",
+      "gost12": "4c8a06415609155b827d067557f5e9a324d271561c6bd229c50e490f0dfefbbe",
+      "index": 2,
+      "kind": "Source",
+      "pool_path": "gstreamer1.attr",
+      "remote_url": "https://src.fedoraproject.org/rpms/gstreamer1/raw/rawhide/f/gstreamer1.attr",
+      "sha256": "340f3a82ccd5f005e503a498b67df82d731cccf8d7eeb4d5627a62d443785b37",
+      "size": 109,
+      "token": "https://src.fedoraproject.org/rpms/gstreamer1/raw/rawhide/f/gstreamer1.attr",
+      "wanted": "gstreamer1.attr"
+    },
+    {
+      "dst_name": "0001-gst-inspect-add-mode-to-output-RPM-requires-format.patch",
+      "gost12": "c54ee26a5c14b348d23ef5db5009ee8fca7eab525292799e038a4e55dff8730c",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "0001-gst-inspect-add-mode-to-output-RPM-requires-format.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/gstreamer1/raw/rawhide/f/0001-gst-inspect-add-mode-to-output-RPM-requires-format.patch",
+      "sha256": "036333a49c60664e76c34636dada030f2aa9c43de24605d94ba143f0d9793c75",
+      "size": 12554,
+      "token": "https://src.fedoraproject.org/rpms/gstreamer1/raw/rawhide/f/0001-gst-inspect-add-mode-to-output-RPM-requires-format.patch",
+      "wanted": "0001-gst-inspect-add-mode-to-output-RPM-requires-format.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "gstreamer1",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.28.0-1",
+    "name": "gstreamer1",
+    "release": "1",
+    "version": "1.28.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "gstreamer1.spec",
+    "gost12": "3335a55596144195360f0d512b893be68d26c5f8566a0a7f4cd80a5590ea9586",
+    "preprocessed_sha256": "e38123d4df92703bcf6cdb23d35ab1d954af2f37a086e6027220a69e613600a1",
+    "sha256": "b77b4b1b79bf3e9d88d137a4beb0ee6298aeecd94c9dec66b83d57fcff779111"
+  }
+}
